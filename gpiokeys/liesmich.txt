@@ -1,0 +1,74 @@
+================================================
+   BeePi GPIO Tastatur-Emulation für Atari
+================================================
+
+Dieses Paket ermöglicht es, physische Taster an den GPIO-Pins 
+des Raspberry Pi zu nutzen, um spezielle Atari-Funktionen in 
+BeePi (Hatari/Aranym) auszulösen.
+
+VORBEREITUNG: Zugriff auf das Linux-Terminal
+--------------------------------------------
+Da BeePi direkt in die Atari-Emulation startet, müssen Sie 
+zuerst zum Linux-Hostsystem wechseln:
+
+1. Rechtsklick auf den Atari-Desktop.
+2. Wählen Sie '/Tools/Quit to host'.
+3. Aranym wird beendet und Sie gelangen zum Linux-Bash-Login.
+4. Melden Sie sich mit den Standard-Zugangsdaten an (falls nicht geändert):
+   - Benutzername: pi
+   - Passwort: beepi
+5. Sobald Sie eingeloggt sind, folgen Sie den Schritten unten.
+6. Um die Emulation neu zu starten, tippen Sie "exit" oder "sudo reboot".
+
+PAKETINHALT:
+------------
+Die ZIP-Datei enthält einen Ordner namens "gpiokeys" mit:
+1. gpiokeys.py           - Die intelligente Python-Logik
+2. gpiokeys.service      - Hintergrunddienst-Konfiguration
+3. install_gpiokeys.sh   - Automatisches Installations-Skript
+4. uninstall_gpiokeys.sh - Sicheres Deinstallations-Skript
+
+INSTALLATION:
+-------------
+1. Kopieren Sie den Ordner "gpiokeys" auf einen USB-Stick.
+2. Stecken Sie den USB-Stick in Ihren Raspberry Pi.
+3. Wechseln Sie zum Linux-Hostsystem (siehe "Vorbereitung" oben).
+4. Kopieren Sie den Ordner vom USB-Stick in Ihr Home-Verzeichnis:
+   cp -r /media/usb0/gpiokeys /home/pi/
+5. Wechseln Sie in den Ordner:
+   cd /home/pi/gpiokeys
+6. Machen Sie die Skripte ausführbar und starten Sie die Installation:
+   chmod +x *.sh
+   sudo ./install_gpiokeys.sh
+   (Hinweis: Internetverbindung für Erstinstallation nötig!)
+
+Der Installer richtet eine virtuelle Umgebung in /h/.system/venv/ 
+ein und startet den Hintergrunddienst automatisch.
+
+GPIO PIN-BELEGUNG (BCM vs. Physischer Pin):
+-------------------------------------------
+Funktion (Atari) | Taste (PC)   | GPIO (BCM) | Pin | Hinweis
+-----------------|--------------|------------|-----|---------
+Hauptmenü        | AltGr + F12  | GPIO 17    | Pin 11 |
+Floppy Dialog    | AltGr + D    | GPIO 22    | Pin 15 | Nur Hatari
+Atari UNDO       | ScrollL./F12 | GPIO 23    | Pin 16 |
+Atari HELP       | PrintScreen  | GPIO 24    | Pin 18 |
+Turbo Modus      | AltGr + X    | GPIO 25    | Pin 22 | Nur Hatari
+Warm Reset       | AltGr + R    | GPIO 08    | Pin 24 | SHIFT halten!
+
+WICHTIGE FUNKTIONSHINWEISE:
+---------------------------
+- SMART-DETECTION: Die Tasten für Floppy (GPIO 22) und Turbo (GPIO 25) 
+  werden automatisch deaktiviert, wenn Aranym läuft. Dies verhindert 
+  die versehentliche Eingabe der Zeichen 'd' und 'x' in Dokumenten.
+- RESET-SICHERUNG: Die Reset-Taste (GPIO 8) löst nur aus, wenn Sie 
+  gleichzeitig die physische SHIFT-Taste an Ihrer Tastatur gedrückt halten.
+- VERDRAHTUNG: Verbinden Sie die Taster jeweils zwischen dem GPIO-Pin 
+  und einem Masse-Pin (GND).
+
+DEINSTALLATION:
+---------------
+Um die Tasten-Emulation zu entfernen, führen Sie aus:
+   sudo ./uninstall_gpiokeys.sh
+================================================
+

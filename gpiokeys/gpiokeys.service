@@ -1,0 +1,13 @@
+[Unit]
+Description=GPIO Key Emulation Service
+After=network.target
+
+[Service]
+ExecStart=/h/.system/venv/bin/python3 -u /h/.system/gpiokeys.py
+WorkingDirectory=/h/.system
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
