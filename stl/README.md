@@ -5,7 +5,8 @@ extra row of function keys (Cherry MX). Current version: April 2026.
 
 Based on the **ATAPI** case by **Philippe Noble**
 ([BeeBox68k](https://sites.google.com/site/beebox68k/home)) – published here
-with his kind permission. Please keep this credit and link when you share the files.
+with his kind permission. Licence: **CC BY-NC-SA 4.0**, like the original – see
+[LICENSE.md](LICENSE.md) for the attribution to use when sharing or remixing.
 
 | File | Part |
 |---|---|
