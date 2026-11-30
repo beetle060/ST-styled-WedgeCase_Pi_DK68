@@ -1,4 +1,4 @@
-# ATAPI STX – Atari-style Raspberry Pi case mods and GPIO keys
+# ST-styled WedgeCase Pi DK68 – Atari ST-style Raspberry Pi case and GPIO keys
 
 Case modifications and button scripts for running
 **[BeePi](https://sites.google.com/site/beebox68k/beepi)** (by **Philippe Noble**,
@@ -14,7 +14,7 @@ by **beetle060**:
 - additional row of function buttons (MENU, DISK, UNDO, HELP, TURBO, RESET)
   with Cherry MX switches
 - adapted for the **Dierya DK68** keyboard
-- variants for the Raspberry Pi 5 (STX) and for a **MiSTer Pi** FPGA board
+- variants for the Raspberry Pi 5 and for a **MiSTer Pi** FPGA board
 
 ## Contents
 
@@ -46,8 +46,8 @@ without it a long press simply does nothing.
 Installation on the BeePi (internet access needed):
 
 ```bash
-git clone https://github.com/beetle060/atapi-stx.git
-cd atapi-stx/gpiokeys
+git clone https://github.com/beetle060/ST-styled-WedgeCase_Pi_DK68.git
+cd ST-styled-WedgeCase_Pi_DK68/gpiokeys
 sudo ./install_gpiokeys.sh
 ```
 

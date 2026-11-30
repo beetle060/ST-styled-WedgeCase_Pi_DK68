@@ -1,4 +1,4 @@
-# STL files – ATAPI STX for Dierya DK68
+# STL files – ST-styled WedgeCase for Dierya DK68
 
 Modified case parts for the ATAPI case with a **Dierya DK68** keyboard and an
 extra row of function keys (Cherry MX). Current version: April 2026.
