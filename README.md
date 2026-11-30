@@ -63,7 +63,8 @@ with his kind permission. Like the original, the **STL files** are licensed unde
 **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)** –
 see [stl/LICENSE.md](stl/LICENSE.md) for the attribution to use when sharing or remixing.
 
-Licence for the gpiokeys scripts: to be decided.
+The **gpiokeys** scripts are licensed under the **MIT License** – see
+[gpiokeys/LICENSE](gpiokeys/LICENSE).
 
 ## Authors
 
