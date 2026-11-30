@@ -24,4 +24,14 @@ with his kind permission. Licence: **CC BY-NC-SA 4.0**, like the original – se
 | `Atapi DK68 logo plate ATARI STX.stl` / `… blank.stl` | logo plate, with or without lettering |
 | `Switch plate.stl`, `Switch Bottom.stl`, `Switch Button.stl`, `Switch Shaft.stl` | switch assembly |
 
-Printer settings that worked (material, layer height, supports): *to be added.*
+## Printing notes
+
+No specific print settings are given here – you know your own printer best.
+
+The STL files were exported from **Tinkercad**. Some slicers may show warnings
+when importing them (e.g. about non-manifold edges or mesh errors); usually they
+can be ignored or repaired automatically. The case has been sliced with **Cura**
+and **Snapmaker Orca** and printed successfully six times so far.
+
+If a file turns out to be unprintable in your slicer, please open a GitHub issue
+or contact xbeetle@gmail.com – I will try to fix it.
