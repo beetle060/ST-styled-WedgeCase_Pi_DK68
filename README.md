@@ -58,8 +58,11 @@ Details: [gpiokeys/readme.txt](gpiokeys/readme.txt),
 
 ## Licence
 
-The case is derived from Philippe Noble's ATAPI design – please ask him before
-redistributing the STL files. Licence for the gpiokeys scripts: to be decided.
+The case is derived from Philippe Noble's **ATAPI** design. The STL files are
+published here with his kind permission – when you share or remix them, please
+credit Philippe Noble's ATAPI case and link to
+[BeeBox68k](https://sites.google.com/site/beebox68k/home) and this repository.
+Licence for the gpiokeys scripts: to be decided.
 
 ## Authors
 

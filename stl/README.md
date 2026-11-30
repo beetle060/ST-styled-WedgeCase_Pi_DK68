@@ -1,10 +1,26 @@
-# STL files
+# STL files – ATAPI STX for Dierya DK68
 
-Put the exported STL files of the modified case parts here, e.g.
+Modified case parts for the ATAPI case with a **Dierya DK68** keyboard and an
+extra row of function keys (Cherry MX). Current version: April 2026.
 
-- top shell with function key row
-- function key caps / switch holder
-- bottom shell for Raspberry Pi 5 (STX)
-- bottom shell for MiSTer Pi
+Based on the **ATAPI** case by **Philippe Noble**
+([BeeBox68k](https://sites.google.com/site/beebox68k/home)) – published here
+with his kind permission. Please keep this credit and link when you share the files.
 
-Mention the printer settings that worked (material, layer height, supports).
+| File | Part |
+|---|---|
+| `Atapi DK68 top back left.stl` / `… right.stl` | top shell, back half (two parts) |
+| `Atapi DK68 keyb frame left.stl` / `… right.stl` | keyboard frame for the DK68 |
+| `Atapi DK68 keyboard sub PCB mount.stl` | mount for the keyboard sub PCB |
+| `Atapi DK68 function key part left.stl` / `… right.stl` | function key row, two-part version |
+| `Atapi DK68 function key one part.stl` | function key row, one-part version |
+| `Atapi DK68 function keycap Cherry MX.stl` | function key cap for Cherry MX switches |
+| `Atapi DK68 bottom left.stl` / `… right.stl` | bottom shell (two parts) |
+| `Atapi DK68 bottom stiffener front.stl` / `… back.stl` | stiffeners for the bottom shell |
+| `Atapi DK68 back plate left.stl` / `… right.stl` | back plates |
+| `Atapi DK68 midi side plate.stl` | side plate with MIDI cut-outs |
+| `Atapi DK68 HDD cradle.stl` | drive cradle |
+| `Atapi DK68 logo plate ATARI STX.stl` / `… blank.stl` | logo plate, with or without lettering |
+| `Switch plate.stl`, `Switch Bottom.stl`, `Switch Button.stl`, `Switch Shaft.stl` | switch assembly |
+
+Printer settings that worked (material, layer height, supports): *to be added.*
