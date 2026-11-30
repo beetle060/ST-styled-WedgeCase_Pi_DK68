@@ -5,8 +5,8 @@
 # emulator via a virtual keyboard (uinput). The mapping depends on which
 # emulator is running: ARAnyM, Hatari, Atari800 or Altirra.
 #
-# Additionally: hold MENU for 2 seconds = back to ARAnyM (needs beepi-switch
-# from the BeePi 8-bit Expansion Pack; without it a long press does nothing)
+# Additionally: hold MENU for 2 seconds = back to ARAnyM (needs emu-switch
+# from the A8 Expansion Pack; without it a long press does nothing)
 #
 # Buttons: between GPIO pin and GND (internal pull-up).
 
@@ -131,7 +131,7 @@ def menu_pressed():
     menu_state["held"] = False
 
 
-SWITCH = "/usr/local/bin/beepi-switch"   # from the BeePi 8-bit Expansion Pack
+SWITCH = "/usr/local/bin/emu-switch"   # from the A8 Expansion Pack
 
 
 def menu_held():

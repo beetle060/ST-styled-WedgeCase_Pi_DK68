@@ -5,6 +5,9 @@ Case modifications and button scripts for running
 [BeeBox68k](https://sites.google.com/site/beebox68k/home)) in an Atari ST-style
 case with a built-in keyboard.
 
+> This is an independent project, not part of BeePi and not supported by
+> Philippe Noble. Questions: **xbeetle@gmail.com** or a GitHub issue.
+
 The case is based on Philippe Noble's **ATAPI** case. The modifications here are
 by **beetle060**:
 
@@ -36,8 +39,8 @@ DISK and TURBO are disabled in ARAnyM, RESET only works while SHIFT is held.
 | RESET | 8  | 24 |
 
 Holding **MENU for 2 seconds** returns to ARAnyM from Hatari, Atari800 or
-Altirra. This needs `beepi-switch` from the
-[BeePi 8-bit Expansion Pack](https://github.com/beetle060/beepi-8bit);
+Altirra. This needs `emu-switch` from the
+[A8 Expansion Pack](https://github.com/beetle060/a8-expansion);
 without it a long press simply does nothing.
 
 Installation on the BeePi (internet access needed):
@@ -60,6 +63,6 @@ redistributing the STL files. Licence for the gpiokeys scripts: to be decided.
 
 ## Authors
 
-- **beetle060** – case mods, gpiokeys, testing on real hardware
+- **beetle060** (xbeetle@gmail.com) – case mods, gpiokeys, testing on real hardware
 - **Claude** (Anthropic) – co-author of gpiokeys v2 (per-emulator mapping, long press)
 - Case based on **ATAPI** by **Philippe Noble**
